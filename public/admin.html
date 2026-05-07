@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel - Movie Booking System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">MovieFlow Admin</div>
+      <a class="ghost-button admin-cta" href="index.html">Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container admin-page">
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Admin Panel</h2>
+        <span class="admin-note">Add movies and poster images here</span>
+      </div>
+      <form id="movieForm" class="movie-form" enctype="multipart/form-data">
+        <label>
+          Movie Title
+          <input type="text" name="title" placeholder="Movie title" required />
+        </label>
+        <label>
+          Genre
+          <input type="text" name="genre" placeholder="Action, Drama, Sci-Fi..." required />
+        </label>
+        <label>
+          Show Time
+          <input type="text" name="time" placeholder="e.g. 7:30 PM" required />
+        </label>
+        <label>
+          Movie Poster
+          <input type="file" name="poster" accept="image/*" />
+        </label>
+        <button type="submit">Add Movie</button>
+      </form>
+      <div id="movieMessage" class="message"></div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

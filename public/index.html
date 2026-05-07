@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Booking System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">MovieFlow</div>
+      <div class="topbar-actions">
+        <a class="topbar-link" href="#bookingForm">User</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Cinema Tickets</p>
+      <h1>Book your movie seats in a few clicks</h1>
+      <p class="subtext">Choose a movie, select your show time, and save the booking to MongoDB.</p>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Available Movies</h2>
+      <div id="movieList" class="movie-grid"></div>
+    </section>
+
+    <section class="panel booking-panel">
+      <h2>Book Tickets</h2>
+      <form id="bookingForm" class="booking-form">
+        <label>
+          Full Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email Address
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Movie
+          <select name="movie" id="movieSelect" required></select>
+        </label>
+        <label>
+          Show Time
+          <select name="showTime" id="timeSelect" required></select>
+        </label>
+        <label>
+          Number of Seats
+          <input type="number" name="seats" min="1" max="10" value="1" required />
+        </label>
+        <button type="submit">Confirm Booking</button>
+      </form>
+      <div id="message" class="message"></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Recent Bookings</h2>
+        <button id="refreshBookings" class="ghost-button" type="button">Refresh</button>
+      </div>
+      <div id="bookingList" class="booking-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <section class="panel footer-panel">
+      <div class="section-heading">
+        <h2>Admin Panel</h2>
+        <a class="ghost-button admin-cta" href="admin.html">Open Admin Panel</a>
+      </div>
+      <p class="admin-note">Use the separate admin page to add movies and poster images.</p>
+    </section>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
